@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دور الذكاء الاصطناعي في مكافحة الإدمان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <div class="nav-icon">🧠</div>
+    <div class="nav-title">الذكاء الاصطناعي ومكافحة الإدمان</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#ch1">المقدمة</a></li>
+    <li><a href="#ch2">الإدمان</a></li>
+    <li><a href="#ch3">الذكاء الاصطناعي</a></li>
+    <li><a href="#ch4">الدراسات</a></li>
+    <li><a href="#ch5">المشكلات</a></li>
+    <li><a href="#ch6">الأهداف</a></li>
+    <li><a href="#ch7">الأهمية</a></li>
+    <li><a href="#ch8">الفروض</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">📄 بحث علمي — الفصل الأول</div>
+  <h1>دور <em>الذكاء الاصطناعي</em><br>في مكافحة الإدمان</h1>
+  <p>استكشاف علمي لتوظيف تقنيات الذكاء الاصطناعي في الكشف المبكر والتشخيص ومتابعة المتعافين</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><span class="hero-stat-num">85%</span><span class="hero-stat-label">دقة التنبؤ بالسلوك الإدماني</span></div>
+    <div class="hero-stat"><span class="hero-stat-num">10+</span><span class="hero-stat-label">دراسات علمية مرجعية</span></div>
+    <div class="hero-stat"><span class="hero-stat-num">15</span><span class="hero-stat-label">هدفاً بحثياً</span></div>
+    <div class="hero-stat"><span class="hero-stat-num">6</span><span class="hero-stat-label">محاور فروض علمية</span></div>
+  </div>
+</div>
+
+<!-- CHAPTER NAV -->
+<div class="chapter-nav">
+  <button class="ch-btn active" onclick="scrollToChapter('ch1', this)"><span class="ch-num">1</span> المقدمة</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch2', this)"><span class="ch-num">2</span> أنواع الإدمان</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch3', this)"><span class="ch-num">3</span> دور الذكاء الاصطناعي</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch4', this)"><span class="ch-num">4</span> الدراسات السابقة</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch5', this)"><span class="ch-num">5</span> مشكلات البحث</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch6', this)"><span class="ch-num">6</span> الأهداف</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch7', this)"><span class="ch-num">7</span> الأهمية العلمية</button>
+  <button class="ch-btn" onclick="scrollToChapter('ch8', this)"><span class="ch-num">8</span> الفروض</button>
+</div>
+
+<!-- MAIN -->
+<div class="main-wrap">
+
+  <!-- CH1 -->
+  <div class="chapter" id="ch1">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل الأول</span>
+      <h2>المقدمة — تعريف الذكاء الاصطناعي</h2>
+    </div>
+    <div class="intro-lead reveal">
+      الذكاء الاصطناعي <strong>(AI)</strong> هو مجال في علوم الكمبيوتر قادر على أداء مهام تحتاج إلى ذكاء بشري، مثل الفهم والتفكير والتعلم من التجارب واتخاذ القرارات.
+    </div>
+    <div class="cards-3">
+      <div class="card reveal">
+        <span class="card-icon">⚙️</span>
+        <h3>قدرات الذكاء الاصطناعي</h3>
+        <p>الإدراك والتعلم والاستدلال واتخاذ القرارات — يحاكي العمليات العقلية البشرية بدقة وسرعة.</p>
+      </div>
+      <div class="card reveal">
+        <span class="card-icon">✅</span>
+        <h3>مميزاته</h3>
+        <p>زيادة الدقة والسرعة، تحليل بيانات ضخمة، تحسين الخدمات الطبية والتعليمية، وتقليل الجهد والتكلفة.</p>
+      </div>
+      <div class="card reveal">
+        <span class="card-icon">⚠️</span>
+        <h3>عيوبه</h3>
+        <p>فقدان بعض الوظائف البشرية، يفتقر للإبداع والمشاعر الحقيقية، وقد يُهدد الخصوصية أحياناً.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH2 -->
+  <div class="chapter" id="ch2">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل الثاني</span>
+      <h2>أنواع الإدمان</h2>
+    </div>
+    <div class="tabs-wrap reveal">
+      <button class="tab-pill active" onclick="switchTab('chemical', this)">🧪 الكيميائي</button>
+      <button class="tab-pill" onclick="switchTab('behavioral', this)">📱 السلوكي</button>
+      <button class="tab-pill" onclick="switchTab('modern', this)">🌐 حديث</button>
+      <button class="tab-pill" onclick="switchTab('positive', this)">💪 إيجابي</button>
+    </div>
+    <div class="tab-panel active" id="tab-chemical">
+      <div class="a-card"><span class="emoji">💊</span><h4>المخدرات</h4><p>مواد نفسية تؤثر على المخ وتسبب الاعتماد الجسدي والنفسي</p></div>
+      <div class="a-card"><span class="emoji">💉</span><h4>الأدوية والمهدئات</h4><p>إساءة استخدام الأدوية الموصوفة بجرعات أعلى من المقررة</p></div>
+      <div class="a-card"><span class="emoji">🍺</span><h4>الكحول</h4><p>الاعتماد على المشروبات الكحولية مع صعوبة التوقف</p></div>
+      <div class="a-card"><span class="emoji">🚬</span><h4>النيكوتين</h4><p>التدخين ومنتجات التبغ التي تسبب اعتماداً قوياً</p></div>
+    </div>
+    <div class="tab-panel" id="tab-behavioral">
+      <div class="a-card"><span class="emoji">📲</span><h4>الإنترنت والتواصل</h4><p>الاستخدام المفرط للشبكات الاجتماعية</p></div>
+      <div class="a-card"><span class="emoji">🎮</span><h4>الألعاب الإلكترونية</h4><p>قضاء ساعات طويلة بشكل مرضي في ألعاب الفيديو</p></div>
+      <div class="a-card"><span class="emoji">🛍️</span><h4>التسوق القهري</h4><p>الرغبة المستمرة في الشراء بغض النظر عن الحاجة</p></div>
+      <div class="a-card"><span class="emoji">🎰</span><h4>القمار</h4><p>الإدمان على المراهنات والقمار بأشكاله المختلفة</p></div>
+    </div>
+    <div class="tab-panel" id="tab-modern">
+      <div class="a-card"><span class="emoji">🎵</span><h4>تيك توك</h4><p>إدمان مشاهدة المقاطع القصيرة وعدم القدرة على التوقف</p></div>
+      <div class="a-card"><span class="emoji">📺</span><h4>البث الرقمي</h4><p>مشاهدة متواصلة للمحتوى ساعات طويلة يومياً</p></div>
+      <div class="a-card"><span class="emoji">🛒</span><h4>الشراء الإلكتروني</h4><p>الاستجابة القهرية لعروض المتاجر الإلكترونية</p></div>
+    </div>
+    <div class="tab-panel" id="tab-positive">
+      <div class="a-card"><span class="emoji">🏃</span><h4>الرياضة</h4><p>التمسك بممارسة الرياضة بانتظام بما يُفيد الصحة</p></div>
+      <div class="a-card"><span class="emoji">📚</span><h4>القراءة والتعلم</h4><p>الشغف المستمر بالمعرفة وتطوير الذات</p></div>
+      <div class="a-card"><span class="emoji">🤝</span><h4>العمل التطوعي</h4><p>الالتزام بخدمة المجتمع والأعمال الخيرية</p></div>
+      <div class="a-card"><span class="emoji">🥗</span><h4>الأكل الصحي</h4><p>الحرص على التغذية السليمة كنمط حياة ثابت</p></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH3 -->
+  <div class="chapter" id="ch3">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل الثالث</span>
+      <h2>كيف يكافح الذكاء الاصطناعي الإدمان؟</h2>
+    </div>
+    <div class="ai-feature reveal">
+      <div class="ai-feat-icon">🔍</div>
+      <div><h4>الكشف المبكر</h4><p>يكتشف علامات الإدمان قبل أن تسوء الحالة من خلال تحليل البيانات السلوكية.</p></div>
+    </div>
+    <div class="ai-feature reveal">
+      <div class="ai-feat-icon">🎯</div>
+      <div><h4>التشخيص الدقيق</h4><p>خوارزميات متطورة لتحليل بيانات المرضى وتحديد مستوى الإدمان ونوعه.</p></div>
+    </div>
+    <div class="ai-feature reveal">
+      <div class="ai-feat-icon">📊</div>
+      <div><h4>المتابعة والتنبيه</h4><p>تطبيقات ذكية تراقب التقدم العلاجي وترسل تنبيهات عند ظهور مؤشرات انتكاسة.</p></div>
+    </div>
+    <div class="ai-feature reveal">
+      <div class="ai-feat-icon">🚨</div>
+      <div><h4>رصد المحتوى الترويجي</h4><p>التعرف على المحتوى الذي يروّج للمخدرات وإبلاغ الجهات المختصة تلقائياً.</p></div>
+    </div>
+    <div class="ai-feature reveal">
+      <div class="ai-feat-icon">🏥</div>
+      <div><h4>دعم المراكز العلاجية</h4><p>يساعد في وضع خطط وقاية فعّالة مبنية على تحليل البيانات الضخمة.</p></div>
+    </div>
+    <div class="ai-feature reveal">
+      <div class="ai-feat-icon">⌚</div>
+      <div><h4>الأجهزة الذكية</h4><p>الساعات الذكية تقيس نبض القلب ومستوى التوتر وتكشف علامات الانتكاس مبكراً.</p></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH4 -->
+  <div class="chapter" id="ch4">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل الرابع</span>
+      <h2>الدراسات السابقة</h2>
+    </div>
+    <div class="intro-lead reveal">
+      ركّزت الدراسات السابقة على اكتشاف أدوية جديدة، تحليل البيانات لتحديد الأكثر عرضة للإدمان، ورصد علامات الانتكاسة المبكرة.
+    </div>
+    <div class="studies-grid">
+      <div class="study-item reveal"><span class="study-num">1</span><div><h4>مجلة Medevel</h4><p>الذكاء الاصطناعي يحسّن فرص التعافي من الإدمان بشكل ملحوظ.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">2</span><div><h4>منصة Mostaql</h4><p>الذكاء الاصطناعي يقدم حلولاً مبتكرة لعلاج الإدمان.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">3</span><div><h4>مجلة البحوث النفسية (مصر)</h4><p>الإدمان السلوكي وتأثيراته النفسية والاجتماعية.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">4</span><div><h4>مجلة الدراسات النفسية (مصر)</h4><p>أبحاث عن ظاهرة الإدمان في المجتمع المصري.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">5</span><div><h4>المجلة العربية للعلوم النفسية</h4><p>الإدمان باعتباره اضطراباً نفسياً معقداً.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">6</span><div><h4>جامعة الإسكندرية — الطب النفسي</h4><p>قضايا المخدرات من منظور طبي ونفسي متخصص.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">7</span><div><h4>الذكاء الاصطناعي وإدمان المواد</h4><p>ورقة مصرية عن الكشف ومتابعة مدمني المواد النفسية.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">8</span><div><h4>المعرفة المصرية EKB</h4><p>تطبيقات الذكاء الاصطناعي في الرعاية الصحية.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">9</span><div><h4>إدمان الإنترنت — Covid-19</h4><p>دراسة عن انتشار إدمان الإنترنت خلال الجائحة.</p></div></div>
+      <div class="study-item reveal"><span class="study-num">10</span><div><h4>دراسة Smith et al.</h4><p>خوارزميات التعلم الآلي حققت دقة <strong>85%</strong> في التنبؤ بالسلوك الإدماني.</p></div></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH5 -->
+  <div class="chapter" id="ch5">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل الخامس</span>
+      <h2>مشكلات البحث</h2>
+    </div>
+    <div class="problem-item reveal"><span class="p-num">01</span><div class="p-icon">🔎</div><div><h4>صعوبة الاكتشاف المبكر</h4><p>الطرق التقليدية تعتمد على الاعتراف الذاتي مما يُقلل فرص التدخل المبكر.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">02</span><div class="p-icon">👨‍⚕️</div><div><h4>نقص الكوادر المتخصصة</h4><p>عدم كفاية الأطباء والمعالجين النفسيين لمتابعة الحالات بشكل مستمر.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">03</span><div class="p-icon">📉</div><div><h4>ضعف المتابعة بعد العلاج</h4><p>ارتفاع نسب الانتكاس بسبب غياب أنظمة ذكية لمتابعة المتعافين.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">04</span><div class="p-icon">🎯</div><div><h4>عدم تخصيص العلاج</h4><p>البرامج التقليدية موحّدة ولا تراعي الفروق النفسية لكل حالة.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">05</span><div class="p-icon">📊</div><div><h4>قلة استخدام البيانات الضخمة</h4><p>عدم الاستفادة من البيانات السلوكية والصحية للتنبؤ بالإدمان.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">06</span><div class="p-icon">💡</div><div><h4>ضعف الوعي بالذكاء الاصطناعي</h4><p>قلة معرفة المؤسسات العلاجية بدور الذكاء الاصطناعي في التشخيص.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">07</span><div class="p-icon">🔬</div><div><h4>محدودية الدراسات العربية</h4><p>نقص الأبحاث المحلية التي توضح فاعلية الذكاء الاصطناعي عربياً.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">08</span><div class="p-icon">🔒</div><div><h4>التحديات الأخلاقية والخصوصية</h4><p>الخوف من انتهاك خصوصية المرضى عند تحليل البيانات الشخصية.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">09</span><div class="p-icon">🏗️</div><div><h4>ضعف البنية التكنولوجية</h4><p>عدم توفر البنية التحتية اللازمة في بعض المؤسسات العلاجية.</p></div></div>
+    <div class="problem-item reveal"><span class="p-num">10</span><div class="p-icon">📏</div><div><h4>صعوبة قياس الفاعلية</h4><p>غياب معايير واضحة لتقييم نجاح تقنيات الذكاء الاصطناعي.</p></div></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH6 -->
+  <div class="chapter" id="ch6">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل السادس</span>
+      <h2>أهداف البحث</h2>
+    </div>
+    <div class="intro-lead reveal"><strong>الهدف العام:</strong> التعرف على دور الذكاء الاصطناعي في مكافحة الإدمان وبيان فاعليته في الوقاية والعلاج والتأهيل.</div>
+    <div class="goals-grid">
+      <div class="goal-item reveal"><span class="goal-num">1</span><p>توضيح مفهوم الذكاء الاصطناعي وأهم تقنياته في المجال الصحي.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">2</span><p>التعرف على أنواع الإدمان التي يساهم الذكاء الاصطناعي في مكافحتها.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">3</span><p>تخصيص البرامج العلاجية وفقاً لاحتياج كل مريض.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">4</span><p>رصد التحديات التي تواجه استخدام الذكاء الاصطناعي في مكافحة الإدمان.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">5</span><p>تقديم مقترحات لتفعيل دور الذكاء الاصطناعي في المؤسسات العلاجية.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">6</span><p>رصد دور الذكاء الاصطناعي في جمع وتحليل البيانات الضخمة.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">7</span><p>التعرف على مدى قبول المرضى لتقنيات الذكاء الاصطناعي في العلاج.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">8</span><p>دراسة إمكانية دمج الذكاء الاصطناعي مع البرامج العلاجية التقليدية.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">9</span><p>دراسة الروبوتات والمساعدات الافتراضية في تقديم الدعم النفسي.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">10</span><p>أثر الذكاء الاصطناعي في تحسين التواصل بين المريض والمعالج.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">11</span><p>دراسة مستقبل استخدام الذكاء الاصطناعي في مكافحة الإدمان.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">12</span><p>فهم أسباب الإدمان وجذوره النفسية والاجتماعية.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">13</span><p>تقديم تدخلات علاجية سريعة في حالات الخطر الفوري.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">14</span><p>إشراك الأهل والأخصائيين في منظومة العلاج المتكاملة.</p></div>
+      <div class="goal-item reveal"><span class="goal-num">15</span><p>تقديم تدخلات نفسية متقدمة ومتخصصة للمدمنين.</p></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH7 -->
+  <div class="chapter" id="ch7">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل السابع</span>
+      <h2>الأهمية العلمية</h2>
+    </div>
+    <div class="importance-highlight reveal">
+      <h3>خلاصة الأهمية العلمية</h3>
+      <p>الذكاء الاصطناعي ليس بديلاً للطبيب — لكنه أداة علمية قوية تساعد على تعزيز الفهم العلمي للإدمان وتطوير أساليب العلاج وتقليل نسب الانتكاس.</p>
+    </div>
+    <div class="importance-grid">
+      <div class="imp-item reveal"><h4>🧩 فهم أعمق للظاهرة</h4><p>تحليل البيانات النفسية والسلوكية لاستيعاب الإدمان بصورة أدق.</p></div>
+      <div class="imp-item reveal"><h4>🔭 التشخيص المبكر</h4><p>اكتشاف مؤشرات الإدمان في مراحله الأولى وتقليل التحيّز البشري.</p></div>
+      <div class="imp-item reveal"><h4>📈 نماذج تنبؤية للوقاية</h4><p>التنبؤ باحتماليات الانتكاس وتقديم تدخل وقائي مبكر.</p></div>
+      <div class="imp-item reveal"><h4>💊 برامج علاجية مخصصة</h4><p>تصميم خطط علاج فردية تتناسب مع كل حالة.</p></div>
+      <div class="imp-item reveal"><h4>📋 تقييم كفاءة البرامج</h4><p>قياس نتائج برامج علاج الإدمان وتحليل فاعليتها.</p></div>
+      <div class="imp-item reveal"><h4>🔬 بحث متعدد التخصصات</h4><p>الجمع بين علوم الحاسوب وعلم النفس والطب.</p></div>
+      <div class="imp-item reveal"><h4>😊 الدعم النفسي المستمر</h4><p>تحسين الالتزام بالعلاج وتقليل الوصمة الاجتماعية.</p></div>
+      <div class="imp-item reveal"><h4>🌐 أنماط السلوك الإدماني</h4><p>فهم العلاقة بين العوامل النفسية والبيولوجية والاجتماعية.</p></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- CH8 -->
+  <div class="chapter" id="ch8">
+    <div class="chapter-header reveal">
+      <span class="ch-tag">الفصل الثامن</span>
+      <h2>الفروض البحثية</h2>
+    </div>
+    <div class="intro-lead reveal">
+      الفروض هي افتراضات علمية لتوضيح العلاقة بين الذكاء الاصطناعي والإدمان، تُشكّل الإطار الذي يُوجّه البحث ويُحدد النتائج المتوقعة.
+    </div>
+    <div class="accordion">
+      <div class="acc-item reveal" onclick="toggleAcc(this)">
+        <div class="acc-header"><div class="acc-left"><span class="acc-num">أ</span><h4>فروض التشخيص المبكر</h4></div><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><ul>
+          <li>هناك علاقة إيجابية بين الذكاء الاصطناعي وتحسين دقة التشخيص.</li>
+          <li>تعتمد فاعلية التشخيص على حجم ونوع البيانات المستخدمة.</li>
+          <li>يمكن اكتشاف مؤثرات الإدمان قبل ظهور الأعراض السلوكية.</li>
+          <li>الذكاء الاصطناعي يقلل من التحيّز البشري في تقييم الحالات.</li>
+        </ul></div>
+      </div>
+      <div class="acc-item reveal" onclick="toggleAcc(this)">
+        <div class="acc-header"><div class="acc-left"><span class="acc-num">ب</span><h4>فروض فهم أنماط السلوك الإدماني</h4></div><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><ul>
+          <li>تحليل البيانات يساهم في كشف الأنماط الخفية لدى المدمنين.</li>
+          <li>علاقة إيجابية بين الذكاء الاصطناعي وفهم العوامل النفسية والاجتماعية.</li>
+          <li>يساهم في تطوير نظريات علمية أكثر دقة حول الإدمان.</li>
+          <li>يمكن التمييز بين أنواع الإدمان بناءً على البيانات السلوكية.</li>
+        </ul></div>
+      </div>
+      <div class="acc-item reveal" onclick="toggleAcc(this)">
+        <div class="acc-header"><div class="acc-left"><span class="acc-num">ج</span><h4>فروض التنبؤ بالانتكاس</h4></div><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><ul>
+          <li>يمكن التنبؤ باحتمالية الانتكاس قبل حدوثه من خلال البيانات.</li>
+          <li>علاقة إيجابية بين التنبؤ بالانتكاس وتقليل نسبة العودة للإدمان.</li>
+          <li>التنبؤ المبكر يتيح تدخلات أكثر فاعلية وتقليل الأضرار.</li>
+        </ul></div>
+      </div>
+      <div class="acc-item reveal" onclick="toggleAcc(this)">
+        <div class="acc-header"><div class="acc-left"><span class="acc-num">د</span><h4>فروض تخصيص العلاج</h4></div><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><ul>
+          <li>الذكاء الاصطناعي يؤدي إلى برامج علاجية مخصصة أكثر فاعلية.</li>
+          <li>علاقة إيجابية بين العلاج المخصص وتقليل معدلات الانتكاس.</li>
+          <li>يمكن تحديد أفضل طرق العلاج بناءً على بيانات كل حالة.</li>
+          <li>التوصيات الذكية تحسّن الالتزام بالعلاج من قبل المرضى.</li>
+        </ul></div>
+      </div>
+      <div class="acc-item reveal" onclick="toggleAcc(this)">
+        <div class="acc-header"><div class="acc-left"><span class="acc-num">ه</span><h4>فروض الدعم النفسي المستمر</h4></div><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><ul>
+          <li>روبوتات المحادثة والتطبيقات الذكية تعزز الدعم النفسي للمتعافين.</li>
+          <li>علاقة إيجابية بين الدعم النفسي المستمر وتحسين نتائج العلاج.</li>
+          <li>الدعم المستمر يقلل من الوصمة الاجتماعية المرتبطة بالإدمان.</li>
+          <li>يعزز التفاعل بين المريض وفريق العلاج بشكل مستمر.</li>
+        </ul></div>
+      </div>
+      <div class="acc-item reveal" onclick="toggleAcc(this)">
+        <div class="acc-header"><div class="acc-left"><span class="acc-num">و</span><h4>فروض تطوير البحث والسياسات الصحية</h4></div><span class="acc-arrow">▼</span></div>
+        <div class="acc-body"><ul>
+          <li>الذكاء الاصطناعي يسرّع تحليل البيانات ويقدم نتائج أدق.</li>
+          <li>علاقة إيجابية بين تطبيقه والسياسات الصحية الوقائية المبنية على البيانات.</li>
+          <li>يساهم في اكتشاف أساليب علاج جديدة من تحليل البيانات الكبيرة.</li>
+          <li>يقدم توصيات لتطوير برامج وقائية فعّالة لمكافحة الإدمان.</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🧠 الذكاء الاصطناعي ومكافحة الإدمان</div>
+  <p>بحث علمي متخصص — الفصل الأول</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
